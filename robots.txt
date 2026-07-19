@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ghostofpotato.github.io/issamfathi-site/sitemap.xml

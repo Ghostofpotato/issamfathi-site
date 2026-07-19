@@ -19,10 +19,10 @@ Issam Fathi is a technology strategist and the Product Manager of AssetEye by Dr
 ---
 
 ## sameAs link set (paste the same list on every profile so they cross-reference)
-- https://issamfathi.com  (once GitHub Pages is live)
+- https://ghostofpotato.github.io/issamfathi-site/  (personal site — LIVE)
+- https://www.linkedin.com/in/issam-fathi
 - https://dev.to/issam_fathi
 - https://issamfathi.blogspot.com
 - https://www.asseteye.ai
 - https://dronetjek.dk
-- LinkedIn: ADD REAL URL
 - Pinterest: ADD after signup
