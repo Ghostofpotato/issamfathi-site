@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Issam Fathi — Technology Strategist &amp; Product Manager</title>
+<meta name="description" content="Issam Fathi is a technology strategist and the Product Manager of AssetEye by Dronetjek. He helps companies build, adapt, and grow through technology. Based in Tetouan, Morocco." />
+<meta name="author" content="Issam Fathi" />
+<link rel="canonical" href="https://ghostofpotato.github.io/issamfathi-site/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="Issam Fathi — Technology Strategist &amp; Product Manager" />
+<meta property="og:description" content="Technology strategist and Product Manager of AssetEye by Dronetjek. I help companies build, adapt, and grow through technology." />
+<meta property="og:image" content="https://ghostofpotato.github.io/issamfathi-site/assets/img/issam-fathi-headshot.jpg" />
+<meta property="og:url" content="https://ghostofpotato.github.io/issamfathi-site/" />
+<meta property="profile:first_name" content="Issam" />
+<meta property="profile:last_name" content="Fathi" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Issam Fathi — Technology Strategist &amp; Product Manager" />
+<meta name="twitter:image" content="https://ghostofpotato.github.io/issamfathi-site/assets/img/issam-fathi-headshot.jpg" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<!-- schema.org Person: the machine-readable identity that ties every profile + photo to one entity -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Issam Fathi",
+  "givenName": "Issam",
+  "familyName": "Fathi",
+  "jobTitle": "Product Manager",
+  "description": "Technology strategist and Product Manager of AssetEye by Dronetjek. Helps companies build, adapt, and grow through technology.",
+  "url": "https://ghostofpotato.github.io/issamfathi-site/",
+  "image": "https://ghostofpotato.github.io/issamfathi-site/assets/img/issam-fathi-headshot.jpg",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Dronetjek",
+    "url": "https://dronetjek.dk"
+  },
+  "knowsAbout": ["Technology strategy", "Product management", "Drone data and AI", "Growth marketing", "E-commerce"],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Tetouan",
+    "addressCountry": "MA"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/in/issam-fathi",
+    "https://dev.to/issam_fathi",
+    "https://issamfathi.blogspot.com",
+    "https://www.asseteye.ai",
+    "https://dronetjek.dk"
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#0a0b0a; --bg2:#0f1210; --panel:#12160f;
+  --ink:#eef1ea; --muted:#9aa398; --faint:#6c746a;
+  --line:rgba(255,255,255,.09);
+  --accent:#8fd14f; --accent-deep:#2c5230;
+  --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,sans-serif;
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--ink); font-family:var(--sans);
+  font-size:17px; line-height:1.6; -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+body::before{ /* film grain + faint vignette */
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:1; opacity:.5;
+  background:
+    radial-gradient(120% 80% at 78% 8%, rgba(143,209,79,.10), transparent 55%),
+    radial-gradient(90% 60% at 10% 100%, rgba(44,82,48,.18), transparent 60%);
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+.eyebrow{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.serif{font-family:var(--serif)}
+
+/* ---------- nav ---------- */
+nav{position:fixed;top:0;left:0;right:0;z-index:40;transition:.4s ease}
+nav .bar{display:flex;align-items:center;justify-content:space-between;padding:22px 28px;max-width:var(--maxw);margin:0 auto;transition:.4s ease}
+nav.scrolled{backdrop-filter:blur(14px);background:rgba(10,11,10,.72);border-bottom:1px solid var(--line)}
+nav.scrolled .bar{padding:14px 28px}
+.brand{font-family:var(--serif);font-size:19px;letter-spacing:.01em;font-weight:500}
+.brand b{color:var(--accent);font-weight:500}
+.navlinks{display:flex;gap:30px;align-items:center;font-size:14px;color:var(--muted)}
+.navlinks a{transition:.2s}.navlinks a:hover{color:var(--ink)}
+.navcta{border:1px solid var(--line);padding:9px 16px;border-radius:100px;color:var(--ink)!important;transition:.25s}
+.navcta:hover{border-color:var(--accent);background:rgba(143,209,79,.08)}
+@media(max-width:720px){.navlinks a:not(.navcta){display:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;z-index:2;padding:150px 0 90px;min-height:100vh;display:flex;align-items:center}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;width:100%}
+.hero h1{font-family:var(--serif);font-weight:340;font-size:clamp(52px,8.4vw,116px);line-height:.94;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero .role{margin-top:26px;font-size:clamp(18px,2.2vw,23px);color:var(--ink);max-width:30ch;line-height:1.35;font-weight:500}
+.hero .role span{color:var(--muted);font-weight:400}
+.hero .loc{margin-top:22px;display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px;letter-spacing:.02em}
+.hero .loc::before{content:"";width:22px;height:1px;background:var(--accent)}
+.hero-actions{margin-top:38px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:13px 24px;border-radius:100px;font-size:14px;font-weight:500;transition:.25s;border:1px solid var(--line)}
+.btn.primary{background:var(--accent);color:#0a0b0a;border-color:var(--accent)}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 12px 30px -12px rgba(143,209,79,.6)}
+.btn.ghost:hover{border-color:var(--ink)}
+.portrait-frame{position:relative;aspect-ratio:1/1;border-radius:18px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 40px 90px -40px rgba(0,0,0,.9); }
+.portrait-frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(10,11,10,.35))}
+.portrait-frame img{width:100%;height:100%;object-fit:cover;filter:saturate(1.02)}
+.badge{position:absolute;z-index:3;left:16px;bottom:16px;background:rgba(10,11,10,.6);backdrop-filter:blur(8px);
+  border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:12.5px;color:var(--muted)}
+.badge b{color:var(--ink);font-weight:500}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .hero{padding:130px 0 70px;min-height:auto}
+  .portrait-frame{max-width:360px}
+}
+
+/* ---------- sections ---------- */
+section{position:relative;z-index:2;padding:96px 0;border-top:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:220px 1fr;gap:40px;align-items:start}
+.sec-head .label{position:sticky;top:110px}
+.sec-head .label .n{font-family:var(--serif);color:var(--faint);font-size:14px}
+.sec-head h2{font-family:var(--serif);font-weight:340;font-size:clamp(30px,4.6vw,50px);line-height:1.05;letter-spacing:-.015em}
+.prose{font-size:clamp(17px,1.5vw,19px);color:#d7ddd2;max-width:60ch}
+.prose p+p{margin-top:22px}
+.prose strong{color:var(--ink);font-weight:600}
+.prose .lead{font-family:var(--serif);font-size:clamp(21px,2.4vw,27px);line-height:1.4;color:var(--ink);font-weight:340}
+@media(max-width:760px){.sec-head{grid-template-columns:1fr;gap:18px}.sec-head .label{position:static}}
+
+/* what i do */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:14px}
+.card{border:1px solid var(--line);border-radius:16px;padding:28px 24px;background:linear-gradient(180deg,rgba(255,255,255,.02),transparent);transition:.35s}
+.card:hover{border-color:rgba(143,209,79,.35);transform:translateY(-4px)}
+.card .k{font-family:var(--serif);font-size:22px;margin-bottom:10px}
+.card .d{color:var(--muted);font-size:15px;line-height:1.55}
+.card .num{color:var(--accent);font-size:13px;letter-spacing:.2em;font-weight:600}
+@media(max-width:760px){.cards{grid-template-columns:1fr}}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:600px}
+.gitem{position:relative;overflow:hidden;border-radius:16px;border:1px solid var(--line);background:var(--bg2);aspect-ratio:3/4}
+.gitem img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%;transition:1.2s cubic-bezier(.2,.7,.2,1);filter:saturate(1.02)}
+.gitem:hover img{transform:scale(1.05)}
+.gcap{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:26px 16px 15px;font-size:13px;color:#eef4e8;
+  background:linear-gradient(0deg,rgba(8,9,8,.9),transparent);opacity:0;transform:translateY(8px);transition:.4s}
+.gitem:hover .gcap{opacity:1;transform:none}
+@media(max-width:760px){.gallery{grid-template-columns:1fr 1fr}}
+
+/* writing */
+.posts{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.post{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;padding:24px 6px;border-bottom:1px solid var(--line);transition:.3s}
+.post:hover{padding-left:16px;background:linear-gradient(90deg,rgba(143,209,79,.05),transparent)}
+.post .t{font-family:var(--serif);font-size:clamp(19px,2.2vw,24px);font-weight:340}
+.post .m{color:var(--muted);font-size:13px;margin-top:5px}
+.post .arrow{color:var(--faint);font-size:20px;transition:.3s}
+.post:hover .arrow{color:var(--accent);transform:translate(4px,-4px)}
+
+/* footer / connect */
+footer{position:relative;z-index:2;border-top:1px solid var(--line);padding:90px 0 46px}
+.connect{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:end}
+footer h2{font-family:var(--serif);font-weight:340;font-size:clamp(34px,6vw,64px);line-height:1;letter-spacing:-.02em}
+footer h2 em{font-style:italic;color:var(--accent)}
+.social{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.social a{border:1px solid var(--line);border-radius:100px;padding:10px 18px;font-size:14px;color:var(--muted);transition:.25s}
+.social a:hover{color:var(--ink);border-color:var(--accent);background:rgba(143,209,79,.06)}
+.foot-meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:70px;padding-top:26px;border-top:1px solid var(--line);color:var(--faint);font-size:13px}
+@media(max-width:760px){.connect{grid-template-columns:1fr;gap:28px}}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav id="nav"><div class="bar">
+  <a class="brand" href="#top">Issam <b>Fathi</b></a>
+  <div class="navlinks">
+    <a href="#about">About</a>
+    <a href="#work">Approach</a>
+    <a href="#writing">Writing</a>
+    <a class="navcta" href="#connect">Connect</a>
+  </div>
+</div></nav>
+
+<header id="top" class="hero"><div class="wrap"><div class="hero-grid">
+  <div>
+    <div class="eyebrow reveal">Technology strategist · Product manager</div>
+    <h1 class="reveal d1">Issam<br><em>Fathi</em></h1>
+    <p class="role reveal d2">I help companies build, adapt, and grow through technology.
+      <span>Product Manager of AssetEye by Dronetjek.</span></p>
+    <div class="loc reveal d2">Based in Tetouan, Morocco · working in English across Europe, MENA &amp; beyond</div>
+    <div class="hero-actions reveal d3">
+      <a class="btn primary" href="#connect">Get in touch</a>
+      <a class="btn ghost" href="#writing">Read my writing</a>
+    </div>
+  </div>
+  <div class="reveal d2">
+    <div class="portrait-frame" id="heroPortrait">
+      <img src="assets/img/issam-fathi-headshot.jpg" width="1200" height="1200"
+           alt="Issam Fathi, technology strategist and Product Manager of AssetEye by Dronetjek, in Tetouan, Morocco" />
+      <div class="badge"><b>Issam Fathi</b> · Product Manager, AssetEye</div>
+    </div>
+  </div>
+</div></div></header>
+
+<section id="about"><div class="wrap"><div class="sec-head">
+  <div class="label reveal"><div class="eyebrow">About</div><div class="n">01</div></div>
+  <div class="prose">
+    <p class="lead reveal">For more than a decade, <strong>Issam Fathi</strong> has helped companies grow, first through marketing and commerce, and today through technology.</p>
+    <p class="reveal d1">I started in real estate and marketing and spent years as a Chief Marketing Officer across nine companies, including a national airline. I led growth as a vice president in tourism and again in e-commerce. Different industries, one throughline: understand the business, then move it forward.</p>
+    <p class="reveal d1">Today I build technology products. As <strong>Product Manager of AssetEye by Dronetjek</strong>, I turn drone data and AI into decisions people can actually trust, the kind that hold up on a real site, not just in a demo. I sit between engineering, design, and the customer, and I own whether what ships is worth shipping.</p>
+    <p class="reveal d2">I am based in <strong>Tetouan, Morocco</strong>, hold a master's in business, and I am self-taught in technology. I work in English, and I care most about the same thing I always have: helping a company build, adapt, and grow.</p>
+  </div>
+</div></div></section>
+
+<section id="work"><div class="wrap"><div class="sec-head">
+  <div class="label reveal"><div class="eyebrow">Approach</div><div class="n">02</div></div>
+  <div style="flex:1">
+    <p class="prose reveal" style="margin-bottom:34px">Three things I do, wherever I work.</p>
+    <div class="cards">
+      <div class="card reveal"><div class="num">01</div><div class="k serif">Strategy</div><div class="d">Read the market and the business, then set a direction that is honest about constraints and clear about the next move.</div></div>
+      <div class="card reveal d1"><div class="num">02</div><div class="k serif">Product</div><div class="d">Own the roadmap and the gate. Decide what ships, hold the quality bar, and keep engineering, design, and customers aligned.</div></div>
+      <div class="card reveal d2"><div class="num">03</div><div class="k serif">Growth</div><div class="d">Two decades of marketing and commerce, from airlines to e-commerce, turned into demand that compounds.</div></div>
+    </div>
+  </div>
+</div></div></section>
+
+<section id="gallery"><div class="wrap"><div class="sec-head">
+  <div class="label reveal"><div class="eyebrow">Portrait</div><div class="n">03</div></div>
+  <div style="flex:1">
+    <div class="gallery">
+      <div class="gitem reveal">
+        <img src="assets/img/issam-fathi-headshot.jpg" width="1200" height="1200"
+             alt="Issam Fathi, Product Manager of AssetEye by Dronetjek, studio headshot" />
+        <div class="gcap"><b>Issam Fathi</b> — Product Manager, AssetEye</div>
+      </div>
+      <div class="gitem reveal d1">
+        <img src="assets/img/issam-fathi-portrait.jpg" width="883" height="1600"
+             alt="Issam Fathi portrait, technology strategist based in Tetouan, Morocco" />
+        <div class="gcap"><b>Issam Fathi</b> — technology strategist</div>
+      </div>
+    </div>
+  </div>
+</div></div></section>
+
+<section id="writing"><div class="wrap"><div class="sec-head">
+  <div class="label reveal"><div class="eyebrow">Writing</div><div class="n">04</div></div>
+  <div style="flex:1">
+    <p class="prose reveal" style="margin-bottom:26px">I write about technology adoption, drones, and building products outside the usual tech hubs.</p>
+    <div class="posts">
+      <a class="post reveal" href="https://dev.to/issam_fathi" rel="me">
+        <div><div class="t">The hard part of drones was never flying them</div><div class="m">Dev.to · Issam Fathi</div></div><div class="arrow">↗</div></a>
+      <a class="post reveal d1" href="https://dev.to/issam_fathi" rel="me">
+        <div><div class="t">Why real technology gets built outside the tech hubs</div><div class="m">Dev.to · Issam Fathi</div></div><div class="arrow">↗</div></a>
+      <a class="post reveal d1" href="https://dev.to/issam_fathi" rel="me">
+        <div><div class="t">AI for the skeptics: adoption before hype</div><div class="m">Dev.to · Issam Fathi</div></div><div class="arrow">↗</div></a>
+      <a class="post reveal d2" href="https://issamfathi.blogspot.com" rel="me">
+        <div><div class="t">More essays on the blog</div><div class="m">issamfathi.blogspot.com</div></div><div class="arrow">↗</div></a>
+    </div>
+  </div>
+</div></div></section>
+
+<footer id="connect"><div class="wrap">
+  <div class="connect">
+    <div class="reveal">
+      <div class="eyebrow" style="margin-bottom:18px">Connect</div>
+      <h2>Let's build<br>something <em>real.</em></h2>
+    </div>
+    <div class="reveal d1">
+      <p class="prose" style="margin-bottom:18px">Product, technology strategy, or just to talk drones and AI.</p>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/issam-fathi" rel="me" target="_blank">LinkedIn</a>
+        <a href="https://dev.to/issam_fathi" rel="me" target="_blank">Dev.to</a>
+        <a href="https://issamfathi.blogspot.com" rel="me" target="_blank">Blog</a>
+        <a href="https://www.asseteye.ai" target="_blank">AssetEye</a>
+        <a href="https://dronetjek.dk" target="_blank">Dronetjek</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-meta">
+    <span>© <span id="yr"></span> Issam Fathi · Tetouan, Morocco</span>
+    <span>Technology strategist · Product Manager, AssetEye by Dronetjek</span>
+  </div>
+</div></footer>
+
+<script>
+// nav state
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>40),{passive:true});
+// reveal on scroll
+const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// subtle hero parallax
+const hp=document.getElementById('heroPortrait');
+addEventListener('scroll',()=>{const y=Math.min(scrollY,600);hp.style.transform=`translateY(${y*0.04}px)`;},{passive:true});
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
